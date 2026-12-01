@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koushik - Developer Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(11, 11, 56);
+            color: white;
+        }
+        .roboto {
+            font-family: "Roboto", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+            font-variation-settings:
+                "wdth" 100;
+        }
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            font-size: 20px;
+            background-color: rgb(4, 4, 32);
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+        nav ul li a:hover {
+            text-decoration: none;
+            font-size: 1.01rem;
+            color: rgb(125, 17, 17);
+        }
+        .left {
+            font-size: 1.5rem;
+        }
+        .firstSection {
+            display: flex;
+            justify-content: space-around;
+            margin: 110px;
+        }
+        .firstSection>div {
+            width: 30%;
+        }
+        .leftSection {
+            width: 34px;
+            font-size: 1.3rem;
+        }
+        .leftSection .btn{
+            padding:12px;
+            cursor: pointer;
+            color:white;
+            background-color:rgb(21, 21, 95);
+            margin:12px;
+            border-color: rgb(63, 31, 31);
+            border-top: rgb(63, 31, 31);
+            border-bottom:  rgb(63, 31, 31);
+            border-radius: 23px;;
+        }
+        .rightSection img {
+            width: 80%;
+            height: min-content;
+            background-color: transparent;
+            /* margin:34px; */
+        }
+        .purple {
+            color: rgb(92, 10, 169);
+        }
+        #element {
+            color: rgb(92, 10, 169);
+        }
+        .secondSection {
+            max-width: 80vw;
+            margin: auto;
+            height: 80vh;
+        }
+        main hr {
+            border: 0;
+            background: rgb(92, 10, 169);
+            height: 1.7px;
+            margin: 50px 84px;
+        }
+        .secondSection h1 {
+            font-size: 1.5rem;
+        }
+
+        .text-gray {
+            color: gray;
+        }
+
+        .box {
+            background: white;
+            width: 80vw;
+            height: 2px;
+            margin: 56px 0;
+            display: flex;
+        }
+
+        .vertical {
+            height: 93px;
+            width: 1px;
+            background-color: white;
+            margin:0 120px;
+        }
+        .image-top{
+            width:23px;
+            position: relative;
+            top:-32px;
+            left:-9px;
+        }
+        .vertical-title{
+            position: relative;
+            top:75px;
+            width:150px;
+        }
+        .vertical-desc{
+            position: relative;
+            top:86px;
+            color:gray;
+            width:150px;
+            font-size: 9px;
+        }
+        footer{
+            background-color: rgb(12, 12, 68);
+            height:233px;
+        }
+        .footer{
+            display: flex;
+            padding:23px 122px;
+            justify-content: space-around;
+        }
+        .footer ul{
+            list-style:none;
+        }
+        .footer > div{
+            width:223px;
+        }
+        .text-center{
+            color:gray;
+            text-align: center;
+            padding:12px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="left">Koushik's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Service</a></li>
+                    <li><a href="/">Projects</a></li>
+                    <li><a href="/">Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="firstSection">
+            <div class="leftSection">
+                Hi,My name is <span class="purple">M.Koushik</span>
+                <div>I am passionate in Full-Stack Developer</div>
+                <span id="element"></span>
+                <div class="button">
+                    <button class="btn">Dowload Resume</button>
+                    <button class="btn">Visit Github</button>
+                </div>
+            </div>
+            <div class="rightSection">
+                <img src="img/693-transparent.png" alt="Developer">
+            </div>
+        </section>
+        <hr>
+        <section class="secondSection">
+            <span class="text-gray">What I have done so far</span>
+            <h1>Fresher</h1>
+            <div class="box">
+                <div class="vertical">
+                    <img class="image-top" src="img/developer.png" alt="Developer">
+                    <div class="vertical-title">HTML Developer Fresher</div>
+                    <div class="vertical-desc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae facere fugiat voluptatibus repudiandae dolor quasi sint tempore a in velit ullam explicabo doloribus error, veniam animi similique neque! Qui, velit.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="img/developer.png" alt="Developer">
+                    <div class="vertical-title">CSS Developer Fresher</div>
+                    <div class="vertical-desc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae facere fugiat voluptatibus repudiandae dolor quasi sint tempore a in velit ullam explicabo doloribus error, veniam animi similique neque! Qui, velit.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="img/developer.png" alt="Developer">
+                    <div class="vertical-title">JavaScript Developer Fresher</div>
+                    <div class="vertical-desc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae facere fugiat voluptatibus repudiandae dolor quasi sint tempore a in velit ullam explicabo doloribus error, veniam animi similique neque! Qui, velit.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="img/developer.png" alt="Developer">
+                    <div class="vertical-title">Node.js Developer Fresher</div>
+                    <div class="vertical-desc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae facere fugiat voluptatibus repudiandae dolor quasi sint tempore a in velit ullam explicabo doloribus error, veniam animi similique neque! Qui, velit.
+                    </div>
+                    </div>
+                    <div class="vertical">
+                    <img class="image-top" src="img/developer.png" alt="Developer">
+                    <div class="vertical-title">React.js Developer Fresher</div>
+                    <div class="vertical-desc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae facere fugiat voluptatibus repudiandae dolor quasi sint tempore a in velit ullam explicabo doloribus error, veniam animi similique neque! Qui, velit.
+                    </div>
+                    </div>
+                    <div class="vertical">
+                    <img class="image-top" src="img/developer.png" alt="Developer">
+                    <div class="vertical-title">Express.js Developer Fresher</div>
+                    <div class="vertical-desc">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae facere fugiat voluptatibus repudiandae dolor quasi sint tempore a in velit ullam explicabo doloribus error, veniam animi similique neque! Qui, velit.
+                    </div>
+            </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="footer-first">
+                <h3>Koushik Developer Portfolio</h3>
+            </div>
+            <div class="footer-second">
+                <ul>
+                    <li>Home</li>
+                    <li>About Me</li>
+                    <li>Projects</li>
+                    <li>Service</li>
+                    <li>Contact Me</li>
+                </ul>
+            </div>
+            <div class="footer-third">
+                <ul>
+                    <li>Home</li>
+                    <li>About Me</li>
+                    <li>Projects</li>
+                    <li>Service</li>
+                    <li>Contact Me</li>
+                </ul>
+            </div>
+            <div class="footer-fourth">
+                <ul>
+                    <li>Home</li>
+                    <li>About Me</li>
+                    <li>Projects</li>
+                    <li>Service</li>
+                    <li>Contact Me</li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center">
+            copyright &#169; koushikdeveloperportfolio.com | All rights reserved
+        </div>
+    </footer>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Full-Stack Developer', '&amp; Web Design.'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+</html>
